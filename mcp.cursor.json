@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "agent-desktop": {
+      "type": "stdio",
+      "command": "bun",
+      "args": [
+        "--no-env-file",
+        "--config=${CURSOR_PLUGIN_ROOT}/mcp.bunfig.toml",
+        "${CURSOR_PLUGIN_ROOT}/mcp.ts"
+      ],
+      "env": {
+        "NODE_USE_SYSTEM_CA": "1"
+      }
+    }
+  }
+}
