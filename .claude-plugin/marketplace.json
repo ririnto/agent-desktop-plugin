@@ -23,7 +23,7 @@
       "name": "agent-desktop-plugin",
       "repository": "https://github.com/ririnto/agent-desktop-plugin",
       "source": "./",
-      "version": "2026.11.29-1"
+      "version": "2026.11.29-2"
     }
   ]
 }
