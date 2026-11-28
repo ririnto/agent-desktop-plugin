@@ -4,7 +4,9 @@ Observe and control desktop applications through the upstream [Agent Desktop](ht
 
 ## Runtime
 
-Install Bun with `bun` on PATH and Node.js 22.19+ on 22.x or 24.6+ on 24.x, or a newer supported major. The plugin runs `bun x agent-desktop mcp` with system certificate support.
+Install Bun 1.4 or later with `bun` on PATH and Node.js 22.19+ on 22.x or 24.6+ on 24.x, or a newer supported major.
+
+The plugin runs `agent-desktop mcp` when the executable is on PATH. Otherwise, it runs `bun x agent-desktop mcp`. Both paths use system certificate support.
 Use `desktop_status` to check adapter health and `desktop_permissions` to see which OS permissions are available.
 
 ## Install

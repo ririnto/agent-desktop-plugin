@@ -7,7 +7,8 @@
     {
       "name": "agent-desktop-plugin",
       "source": "./",
-      "description": "Desktop observation and automation MCP tools driven by native accessibility trees."
+      "description": "Desktop observation and automation MCP tools driven by native accessibility trees.",
+      "version": "2026.11.29-1"
     }
   ]
 }
